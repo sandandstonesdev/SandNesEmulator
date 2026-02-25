@@ -24,9 +24,13 @@ SandAndStonesNES is a NES emulator project. It aims to emulate the Nintendo Ente
    ```sh
    pytest
    ```
-5. Run the emulator:
+5. Run the emulator (development):
    ```sh
    python main.py
+   ```
+   Or to run the backend as a web server (for streaming/video):
+   ```sh
+   uvicorn main:app --reload --host 0.0.0.0 --port 8000
    ```
 
 ### Frontend (Next.js)
